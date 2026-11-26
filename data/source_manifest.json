@@ -1,0 +1,33 @@
+{
+  "inventory": "June 2021",
+  "published_workbook": "https://public.tableau.com/app/profile/shashank.pabitwar/viz/FIBREOPTICCABLESYSTEM/Howunderseacablesconnecttheworldsinternet",
+  "workbook_download": "https://public.tableau.com/workbooks/FIBREOPTICCABLESYSTEM.twb?showVizHome=no",
+  "retrieved": "2026-11-26",
+  "cable_archive": "https://github.com/worldart/aemkei_submarinecablemap/tree/7a2da3b4915f67f31fc4c0b2b9c737a056918adc",
+  "country_boundaries": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_map_units.geojson",
+  "workbook_references": [
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/whats-a-subsea-cable/",
+    "https://cloud.google.com/blog/products/infrastructure/googles-dunant-subsea-cable-is-now-ready-for-service",
+    "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "https://developers.cloudflare.com/reference-architecture/architectures/cdn/",
+    "https://engineering.fb.com/2025/11/17/connectivity/core-2africa-system-completion-future-connectivity/",
+    "https://ethw.org/Transatlantic_Optical_Cable",
+    "https://github.com/worldart/aemkei_submarinecablemap/tree/7a2da3b4915f67f31fc4c0b2b9c737a056918adc",
+    "https://k-kcs.co.jp/english/solution/introduction.html",
+    "https://mapbox.com/about/maps",
+    "https://openconnect.netflix.com/en/",
+    "https://www.iscpc.org/news/media-enquiries/",
+    "https://www.iscpc.org/publications/submarine-cable-protection-and-the-environment/ICPC_Public_EU_September_2022.pdf",
+    "https://www.itu.int/dms_pub/itu-d/opb/ind/d-ind-global.01-2022-pdf-e.pdf#page=181",
+    "https://www.itu.int/epublications/publication/itu-t-g-9730-2-2024-08-scientific-monitoring-and-reliable-telecommunication-submarine-cable-systems",
+    "https://www.itu.int/epublications/publication/itu-t-g-suppl-41-2024-07-design-guidelines-for-optical-fibre-submarine-cable-systems",
+    "https://www.itu.int/hub/2022/02/restoring-connectivity-tonga-internet/",
+    "https://www.itu.int/itu-d/reports/statistics/2025/11/17/gcr-2025-chapter-3/",
+    "https://www.itu.int/itu-d/sites/bdt-highlights/highlights-march-2022/",
+    "https://www.openstreetmap.org/about",
+    "https://www.subcom.com/documents/2021/Dunant_RFS_Final_3FEBRUARY2021.pdf",
+    "https://www.theiet.org/membership/library-and-archives/the-iet-archives/archives-highlights/the-transatlantic-telegraph-cables-1865-1866",
+    "https://www.unep-wcmc.org/en/keeping-connected-submarine-communications-cables-and-ocean-life",
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+  ]
+}

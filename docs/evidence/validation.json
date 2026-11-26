@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "workbook_sha256": "9ccf8fed6f780298cfb6dbd75ab28150bac67331a308de3f78e762ebef52cff8",
+  "inventory": "June 2021",
+  "systems": 485,
+  "countries_and_territories": 183,
+  "route_vertices": 10240,
+  "row_kinds": {
+    "Coast hit": 12,
+    "Control": 1,
+    "Country marker": 65,
+    "Country outline": 82255,
+    "Device 0": 4,
+    "Device 1": 4,
+    "Device 2": 4,
+    "Device 3": 4,
+    "Device 4": 4,
+    "Land": 5091,
+    "Material hit": 768,
+    "Route": 10240,
+    "System": 485,
+    "Traffic": 10,
+    "Wrap Land": 10182,
+    "Wrap Route": 20480
+  },
+  "worksheets": 90,
+  "scope": "Package CRC, XML parse, unique system IDs, catalog totals, route references and coordinates. No rendering or interaction assertions."
+}
